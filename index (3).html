@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>کتابخانه دبیرستان پیشتاز شهید محمد کاخکی</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#202638;--muted:#758096;--line:#e6eaf1;--accent:#5967d9;--soft:#eef0ff;--green:#24966c;--shadow:0 8px 26px #26345a12}
+[data-theme=dark]{--bg:#111827;--card:#1d2738;--ink:#f3f5fb;--muted:#aab4c6;--line:#344155;--accent:#9ba5ff;--soft:#303653;--green:#55c99b;--shadow:0 8px 26px #0003}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:bold}.logo{width:44px;height:44px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:24px}
+nav{display:flex;gap:8px;overflow:auto;padding:10px 0}
+button,.btn{border:0;border-radius:12px;padding:10px 15px;background:var(--soft);color:var(--ink);font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+button.primary,.primary{background:var(--accent);color:white}button:hover,.btn:hover{filter:brightness(.97)}
+.hero{background:linear-gradient(120deg,var(--soft),var(--card));border:1px solid var(--line);border-radius:24px;padding:30px;margin:18px 0;box-shadow:var(--shadow)}
+h1{font-size:clamp(23px,4vw,36px);margin:0 0 8px}h2{font-size:22px;margin:0 0 14px}h3{margin:0 0 8px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.stat{font-size:28px;font-weight:bold;color:var(--accent)}.section{margin:24px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--ink);font:inherit;margin:5px 0 12px}
+label{font-size:14px;color:var(--muted)}.field{margin:8px 0}table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:right}th{color:var(--muted)}
+.tag{display:inline-block;background:var(--soft);padding:3px 10px;border-radius:20px;font-size:12px}
+.page{display:none}.page.active{display:block}.book{display:flex;gap:12px;align-items:center}.cover{width:58px;height:76px;border-radius:9px;background:linear-gradient(145deg,#c8d0ff,#7786d9);display:grid;place-items:center;color:#fff;font-size:25px;flex-shrink:0}
+footer{text-align:center;color:var(--muted);padding:30px}
+.notice{background:#fff8df;color:#755c12;padding:12px;border-radius:12px;font-size:13px}
+@media(max-width:600px){.wrap{padding:12px}.hero{padding:22px}.top .brand{font-size:14px}nav button{white-space:nowrap}}
+</style></head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="brand"><div class="logo">📚</div><div>کتابخانه دبیرستان پیشتاز<br><small class="muted">شهید محمد کاخکی</small></div></div>
+<div class="actions"><button onclick="toggleTheme()">🌙 تم</button><button onclick="go('home')">خانه</button></div></div>
+<nav>
+<button onclick="go('home')">خانه</button><button onclick="go('books')">کتاب‌ها</button><button onclick="go('membership')">عضویت</button><button onclick="go('studentLogin')">ورود دانش‌آموز</button><button onclick="go('staffLogin')">ورود مسئول</button><button onclick="go('adminLogin')">مدیریت</button>
+</nav></div></header>
+<main class="wrap">
+<section id="home" class="page active">
+<div class="hero"><span class="tag">کتابخانه مدرسه</span><h1>به کتابخانه دبیرستان پیشتاز خوش آمدید</h1><p class="muted">دنیایی از دانایی، مطالعه و تجربه‌های تازه در انتظار شماست.</p><div class="actions"><button class="primary" onclick="go('books')">مشاهده کتاب‌ها</button><button onclick="go('membership')">درخواست عضویت حضوری</button></div></div>
+<div class="grid section"><div class="card"><div class="stat">📖</div><h3>فهرست کتاب‌ها</h3><p class="muted">مشاهده عنوان و محل قرارگیری کتاب‌ها</p><button onclick="go('books')">مشاهده</button></div><div class="card"><div class="stat">🏆</div><h3>مسابقات و برندگان</h3><p class="muted">خبرهای فرهنگی و مسابقات کتاب‌خوانی</p></div><div class="card"><div class="stat">🪪</div><h3>پنل اعضا</h3><p class="muted">مشاهده کارت و سوابق امانت</p><button onclick="go('studentLogin')">ورود اعضا</button></div></div>
+<div class="card section"><h2>آخرین اخبار کتابخانه</h2><p>به‌زودی اخبار و اطلاعیه‌های کتابخانه در این بخش قرار می‌گیرد.</p></div>
+</section>
+<section id="books" class="page"><h2>فهرست کتاب‌ها</h2><p class="muted">نمونه نمایشی؛ اطلاعات کتاب‌ها قابل تغییر و تکمیل است.</p><div class="grid">
+<div class="card book"><div class="cover">📘</div><div><b>قصه‌های خوب برای بچه‌های خوب</b><div class="muted">ادبیات · قفسه A1</div><span class="tag">موجود</span></div></div>
+<div class="card book"><div class="cover">📗</div><div><b>دانشنامه نوجوان</b><div class="muted">علمی · قفسه B2</div><span class="tag">موجود</span></div></div>
+<div class="card book"><div class="cover">📙</div><div><b>سفر به دنیای دانش</b><div class="muted">علمی · قفسه C1</div><span class="tag">در امانت</span></div></div>
+</div></section>
+<section id="membership" class="page"><h2>عضویت حضوری</h2><div class="card"><p>هزینه عضویت نمونه: <b>۵۰٬۰۰۰ تومان</b></p><p class="muted">برای عضویت به مسئول کتابخانه مراجعه کنید. این فرم فقط نمایشی است.</p><label>نام و نام خانوادگی</label><input placeholder="نام شما"><label>پایه و کلاس</label><input placeholder="مثلاً هفتم - ۱"><button class="primary" onclick="alert('این فرم در نسخه نمایشی ثبت نمی‌شود؛ برای عضویت حضوری مراجعه کنید.')">ثبت درخواست نمایشی</button></div></section>
+<section id="studentLogin" class="page"><h2>ورود دانش‌آموزان</h2><div class="card"><label>کد عضویت</label><input placeholder="کد اختصاصی دانش‌آموز"><button class="primary" onclick="alert('ورود واقعی هنوز فعال نیست.')">ورود</button></div></section>
+<section id="studentPanel" class="page"><h2>پنل دانش‌آموز</h2><div class="grid"><div class="card"><h3>کارت عضویت</h3><p>نام: نمونه دانش‌آموز</p><p>کد عضویت: ST-1024</p></div><div class="card"><h3>کتاب‌های امانت گرفته‌شده</h3><p>نمونه‌ای برای نمایش</p><p>تاریخ امانت: ۱۴۰۵/۰۹/۰۱</p><p>تاریخ بازگشت: ۱۴۰۵/۰۹/۱۵</p></div></div></section>
+<section id="staffLogin" class="page"><h2>ورود مسئول کتابخانه</h2><div class="card"><label>کد مسئول</label><input placeholder="کد مسئول"><button class="primary" onclick="alert('ورود واقعی هنوز فعال نیست.')">ورود</button></div></section>
+<section id="staffPanel" class="page"><h2>پنل مسئول</h2><div class="card"><h3>مدیریت امانت‌ها</h3><p class="muted">در نسخه واقعی مسئول می‌تواند امانت و تاریخ‌ها را ثبت و ویرایش کند.</p><button onclick="alert('این قابلیت در نسخه نمایشی فعال نیست.')">ثبت امانت نمایشی</button></div></section>
+<section id="adminLogin" class="page"><h2>ورود مدیر</h2><div class="card"><label>نام کاربری مدیر</label><input placeholder="نام کاربری"><label>رمز عبور</label><input type="password" placeholder="رمز عبور"><button class="primary" onclick="go('admin')">مشاهده پیش‌نمایش مدیریت</button><p class="muted">این دکمه فقط پیش‌نمایش است و احراز هویت واقعی ندارد.</p></div></section>
+<section id="admin" class="page"><h2>داشبورد مدیریت</h2><div class="grid"><div class="card"><div class="stat">120</div>دانش‌آموز نمونه</div><div class="card"><div class="stat">350</div>کتاب نمونه</div><div class="card"><div class="stat">18</div>امانت فعال نمونه</div></div>
+<div class="grid section"><div class="card"><h3>مدیریت دانش‌آموزان</h3><p class="muted">افزودن و ویرایش اطلاعات در نسخه واقعی</p></div><div class="card"><h3>مدیریت مسئولان</h3><p class="muted">تعریف نقش و کد مسئول</p></div><div class="card"><h3>مدیریت امانت‌ها</h3><p class="muted">ثبت تاریخ امانت و بازگشت</p></div><div class="card"><h3>مدیریت کتاب‌ها</h3><p class="muted">عنوان، موضوع، تعداد و قفسه</p></div><div class="card"><h3>اخبار و مسابقات</h3><p class="muted">انتشار اطلاعیه‌ها و نتایج</p></div><div class="card"><h3>تنظیمات ظاهر</h3><p class="muted">تغییر تم و محتوای صفحه اصلی</p></div></div></section>
+<div class="notice section">نسخه نمایشی رابط کاربری است؛ ورود، ذخیره اطلاعات، دیتابیس و عملیات مدیریت هنوز فعال نیست. از اطلاعات واقعی دانش‌آموزان یا رمزهای عبور استفاده نکنید.</div>
+</main><footer>طراحی نمونه: ماهان ربانی · کتابخانه دبیرستان پیشتاز شهید محمد کاخکی</footer>
+<script>
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));let el=document.getElementById(id);if(el)el.classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+function toggleTheme(){let d=document.documentElement;d.dataset.theme=d.dataset.theme==='dark'?'':'dark'}
+</script></body></html>
